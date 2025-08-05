@@ -1,0 +1,1 @@
+user-facing instructions for how to download and install the VR software or access the website
