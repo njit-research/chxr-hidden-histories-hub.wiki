@@ -1,6 +1,6 @@
-1. Home
-2. Getting Started - Developers
-3. Setup and Installation
-4. Uploading Data to Hidden Histories
-5. FAQ: General
-6. FAQ: Technical
+1. [Home](https://github.com/njit-research/chxr-hidden-histories-hub/wiki)
+2. [Getting Started - Developers](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/getting-started---developers)
+3. [Setup and Installation](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/setup-and-installation)
+4. [Uploading Data to Hidden Histories](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/uploading-data-to-hidden-histories)
+5. [FAQ: General](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/FAQ:-General)
+6. [FAQ: Technical](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/FAQ:-Technical)
