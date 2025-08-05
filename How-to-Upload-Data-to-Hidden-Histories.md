@@ -1,0 +1,1 @@
+This is user side information about how to use the web application
