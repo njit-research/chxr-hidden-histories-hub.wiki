@@ -22,3 +22,20 @@ provide the viewer a more comprehensive experience by understanding the surround
 - Incorporate body and gaze tracking technology to analyze user interactions with the immersive environments, generating valuable insights into audience engagement with information provided and contributing to the development of more effective XR experiences. This data will enable researchers to better understand how users respond to and interact with the reconstructed spaces and annotations within, informing future design choices and enhancing the overall impact of the project.
 - Investigate and reveal the hidden histories of three case studies: Ottoman/Turkish psychiatric institutions (Dr. Ozludil), sacred art through edicole sacre in Rome (Dr. Hamilton), and consumption in nineteenth-century Istanbul (Dr. Altin), through digital spatial analysis and XR technologies (Dr. Vinnikov). These case studies will involve digital reconstruction, and the creation of immersive XR experiences based on extensive archival research that have been carried out by co-Pis, shedding light on previously overlooked aspects of history and enriching our understanding of these diverse cultural contexts.
 - Engage the public and art/architecture historical peers in exploring these untold stories, promoting interdisciplinary research, and supporting the decolonization of western-centric narratives. By making these hidden histories accessible and inviting collaboration from various disciplines, the project will foster dialogue and understanding across cultural, historical, and disciplinary boundaries. This engagement will contribute to the development of more inclusive historical narratives and inspire further research in the field.
+
+### Case Studies: Hidden Histories in Action
+
+<p align="center">
+  <img src="https://github.com/njit-research/chxr-hidden-histories-hub/blob/63a27160cd02d5e5ea4a55691fd22ddd1f20cd67/docs/Toptasi%20Asylum%20Prototype.png" />
+</p>
+Toptasi Asylum Prototype | Istanbul
+
+<p align="center">
+  <img src="https://github.com/njit-research/chxr-hidden-histories-hub/blob/63a27160cd02d5e5ea4a55691fd22ddd1f20cd67/docs/Baker%20Department%20Store%20Prototype.png" />
+</p>
+Baker Department Store | Istanbul
+
+<p align="center">
+  <img src="https://github.com/njit-research/chxr-hidden-histories-hub/blob/63a27160cd02d5e5ea4a55691fd22ddd1f20cd67/docs/Arco%20dei%20Banchi%20Madonna%20Prototype.png" />
+</p>
+Arco dei Banchi Madonna | Rome
