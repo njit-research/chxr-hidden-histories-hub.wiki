@@ -28,14 +28,11 @@ provide the viewer a more comprehensive experience by understanding the surround
 <p align="center">
   <img src="https://github.com/njit-research/chxr-hidden-histories-hub/blob/63a27160cd02d5e5ea4a55691fd22ddd1f20cd67/docs/Toptasi%20Asylum%20Prototype.png" />
 </p>
-Toptasi Asylum Prototype | Istanbul
 
 <p align="center">
   <img src="https://github.com/njit-research/chxr-hidden-histories-hub/blob/63a27160cd02d5e5ea4a55691fd22ddd1f20cd67/docs/Baker%20Department%20Store%20Prototype.png" />
 </p>
-Baker Department Store | Istanbul
 
 <p align="center">
   <img src="https://github.com/njit-research/chxr-hidden-histories-hub/blob/63a27160cd02d5e5ea4a55691fd22ddd1f20cd67/docs/Arco%20dei%20Banchi%20Madonna%20Prototype.png" />
 </p>
-Arco dei Banchi Madonna | Rome
