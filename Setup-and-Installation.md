@@ -1,4 +1,6 @@
-user-facing instructions for how to download and install the VR software or access the website
+> [!NOTE]
+> This wiki is currently in the editing process
+> All information may not be up to date, and not all features are functional. Please contact the dev team with any questions
 
 # Accessing the Website
 
