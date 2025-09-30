@@ -1,4 +1,6 @@
-This is user side information about how to use the web application
+> [!NOTE]
+> This wiki is currently in the editing process
+> All information may not be up to date, and not all features are functional. Please contact the dev team with any questions
 
 # Creating a New Project 
 ## For New PI's and Project Administrators
