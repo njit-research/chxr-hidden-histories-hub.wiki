@@ -3,4 +3,5 @@ CHXR has been far from alone in leveraging extended reality technology to create
 - [Dendur Decoded - The Metropolitan Museum of Art](https://www.metmuseum.org/atopia/dendur)
 - [Musée des Plans-Reliefs](https://zooomez.fr/MC/musee-plans-reliefs/)
 - [Lambert Castle North Wing Virtual Tour](https://storage.net-fs.com/hosting/8057581/0/)
+- [Arif Hikmet Koyunoglu — 3B Tur](https://www.iae.org.tr/3b-tur/arif-hikmet-koyunoglu/)
 - [Digital Bomarzo](https://digitalbomarzo.dicea.unipd.it/home)
