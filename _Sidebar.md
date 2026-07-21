@@ -4,6 +4,6 @@
 4. [Uploading Data to Hidden Histories](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/uploading-data-to-hidden-histories)
 5. [Helpful Tutorials](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/Helpful-Tutorials)
 6. [FAQ: For General Users](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/FAQ:-General)
-7. [FAQ: For Developers](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/FAQ:-Technical)
+7. [FAQ: For Developers](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/FAQ:-For-Developers)
 8. [Test Data for Development](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/Test-Data-for-Development)
 9. [Comparable Projects](https://github.com/njit-research/chxr-hidden-histories-hub/wiki/Comparable-Projects)
